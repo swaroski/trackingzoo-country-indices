@@ -1,0 +1,1437 @@
+index,country_code,country,score,rank,year,inputs_used
+affordability,MYS,Malaysia,96.1,1,2025,3
+affordability,BLR,Belarus,95.607,2,2025,3
+affordability,KAZ,Kazakhstan,94.601,3,2025,3
+affordability,AZE,Azerbaijan,94.066,4,2025,3
+affordability,MNE,Montenegro,89.467,5,2025,3
+affordability,OMN,Oman,88.788,6,2025,2
+affordability,SAU,Saudi Arabia,88.505,7,2025,2
+affordability,TUR,Turkiye,88.098,8,2025,3
+affordability,RUS,Russian Federation,87.353,9,2025,2
+affordability,EGY,"Egypt, Arab Rep.",87.167,10,2025,3
+affordability,ALB,Albania,86.309,11,2025,3
+affordability,ROU,Romania,85.922,12,2025,3
+affordability,POL,Poland,85.591,13,2025,3
+affordability,MKD,North Macedonia,85.257,14,2025,3
+affordability,LTU,Lithuania,85.103,15,2025,3
+affordability,MUS,Mauritius,84.951,16,2025,3
+affordability,ARE,United Arab Emirates,84.788,17,2025,3
+affordability,BTN,Bhutan,83.869,18,2025,3
+affordability,DOM,Dominican Republic,83.692,19,2025,3
+affordability,PRT,Portugal,83.677,20,2025,3
+affordability,ARG,Argentina,83.504,21,2025,2
+affordability,KWT,Kuwait,83.3,22,2025,2
+affordability,MDA,Moldova,83.167,23,2025,3
+affordability,SVN,Slovenia,83.021,24,2025,3
+affordability,NPL,Nepal,82.982,25,2025,3
+affordability,TUN,Tunisia,82.68,26,2025,3
+affordability,BEL,Belgium,82.467,27,2025,3
+affordability,ITA,Italy,82.265,28,2025,3
+affordability,HRV,Croatia,82.241,29,2025,3
+affordability,CZE,Czechia,81.855,30,2025,3
+affordability,MAR,Morocco,81.627,31,2025,3
+affordability,NLD,Netherlands,81.594,32,2025,3
+affordability,AUT,Austria,81.487,33,2025,3
+affordability,BIH,Bosnia and Herzegovina,81.289,34,2025,3
+affordability,ESP,Spain,80.994,35,2025,3
+affordability,IRN,"Iran, Islamic Rep.",80.82,36,2025,2
+affordability,FRA,France,80.507,37,2025,3
+affordability,LVA,Latvia,80.076,38,2025,3
+affordability,UZB,Uzbekistan,79.714,39,2025,3
+affordability,MEX,Mexico,79.59,40,2025,3
+affordability,CYP,Cyprus,79.506,41,2025,3
+affordability,VNM,Viet Nam,79.331,42,2025,3
+affordability,GBR,United Kingdom,79.097,43,2025,3
+affordability,JOR,Jordan,79.068,44,2025,3
+affordability,LUX,Luxembourg,79.059,45,2025,3
+affordability,GUY,Guyana,79.032,46,2025,3
+affordability,ARM,Armenia,79.024,47,2025,3
+affordability,GRC,Greece,78.943,48,2025,3
+affordability,QAT,Qatar,78.897,49,2025,3
+affordability,BGR,Bulgaria,78.85,50,2025,3
+affordability,EST,Estonia,78.843,51,2025,3
+affordability,DEU,Germany,78.368,52,2025,3
+affordability,FIN,Finland,78.188,53,2025,3
+affordability,BHR,Bahrain,77.833,54,2025,2
+affordability,USA,United States,77.512,55,2025,3
+affordability,SVK,Slovak Republic,77.438,56,2025,3
+affordability,THA,Thailand,77.2,57,2025,2
+affordability,BGD,Bangladesh,77.167,58,2025,3
+affordability,PRY,Paraguay,76.958,59,2025,3
+affordability,MLT,Malta,76.908,60,2025,3
+affordability,KGZ,Kyrgyz Republic,76.889,61,2025,3
+affordability,AUS,Australia,76.721,62,2025,3
+affordability,LCA,St. Lucia,76.648,63,2025,3
+affordability,SRB,Serbia,76.568,64,2025,3
+affordability,DNK,Denmark,76.513,65,2025,3
+affordability,LKA,Sri Lanka,76.309,66,2025,3
+affordability,SWE,Sweden,76.122,67,2025,3
+affordability,SUR,Suriname,75.058,68,2025,3
+affordability,NOR,Norway,74.849,69,2025,3
+affordability,SDN,Sudan,74.745,70,2025,2
+affordability,BOL,Bolivia,74.624,71,2025,3
+affordability,CHN,China,74.467,72,2025,3
+affordability,ECU,Ecuador,74.048,73,2025,3
+affordability,COL,Colombia,73.85,74,2025,3
+affordability,CAN,Canada,73.616,75,2025,3
+affordability,BRN,Brunei Darussalam,73.483,76,2025,2
+affordability,BRA,Brazil,73.178,77,2025,3
+affordability,IND,India,73.091,78,2025,3
+affordability,MNG,Mongolia,73.009,79,2025,3
+affordability,DZA,Algeria,72.649,80,2025,3
+affordability,BLZ,Belize,71.986,81,2025,3
+affordability,TTO,Trinidad and Tobago,71.906,82,2025,3
+affordability,HUN,Hungary,71.834,83,2025,3
+affordability,MDV,Maldives,71.739,84,2025,3
+affordability,CHL,Chile,71.5,85,2025,3
+affordability,GRD,Grenada,71.381,86,2025,3
+affordability,KOR,"Korea, Rep.",71.274,87,2025,3
+affordability,IRQ,Iraq,71.009,88,2025,3
+affordability,IRL,Ireland,70.955,89,2025,3
+affordability,JPN,Japan,70.552,90,2025,3
+affordability,CHE,Switzerland,70.518,91,2025,3
+affordability,PHL,Philippines,70.463,92,2025,3
+affordability,ISL,Iceland,70.335,93,2025,3
+affordability,URY,Uruguay,70.007,94,2025,3
+affordability,GTM,Guatemala,69.94,95,2025,3
+affordability,ISR,Israel,69.093,96,2025,3
+affordability,NZL,New Zealand,68.613,97,2025,2
+affordability,FJI,Fiji,68.48,98,2025,3
+affordability,PAN,Panama,68.455,99,2025,3
+affordability,CIV,Cote d'Ivoire,68.123,100,2025,3
+affordability,PER,Peru,67.41,101,2025,3
+affordability,NIC,Nicaragua,66.445,102,2025,3
+affordability,TJK,Tajikistan,66.424,103,2025,2
+affordability,GNQ,Equatorial Guinea,65.904,104,2025,3
+affordability,PAK,Pakistan,65.861,105,2025,3
+affordability,CRI,Costa Rica,65.633,106,2025,3
+affordability,SGP,Singapore,65.63,107,2025,2
+affordability,VCT,St. Vincent and the Grenadines,65.081,108,2025,2
+affordability,KHM,Cambodia,64.973,109,2025,2
+affordability,JAM,Jamaica,64.753,110,2025,3
+affordability,GMB,"Gambia, The",64.281,111,2025,3
+affordability,SEN,Senegal,64.077,112,2025,3
+affordability,KNA,St. Kitts and Nevis,63.959,113,2025,2
+affordability,DMA,Dominica,63.931,114,2025,2
+affordability,GAB,Gabon,63.275,115,2025,3
+affordability,LAO,Lao PDR,62.926,116,2025,3
+affordability,MRT,Mauritania,62.169,117,2025,3
+affordability,CPV,Cabo Verde,61.549,118,2025,3
+affordability,STP,Sao Tome and Principe,61.427,119,2025,3
+affordability,BEN,Benin,61.221,120,2025,3
+affordability,HND,Honduras,61.194,121,2025,3
+affordability,DJI,Djibouti,60.847,122,2025,3
+affordability,SWZ,Eswatini,60.501,123,2025,3
+affordability,IDN,Indonesia,60,124,2025,3
+affordability,MLI,Mali,59.349,125,2025,3
+affordability,CMR,Cameroon,58.942,126,2025,3
+affordability,GIN,Guinea,57.808,127,2025,3
+affordability,AGO,Angola,57.805,128,2025,3
+affordability,ZAF,South Africa,57.597,129,2025,3
+affordability,LBN,Lebanon,57.332,130,2025,3
+affordability,GHA,Ghana,56.896,131,2025,3
+affordability,COM,Comoros,56.59,132,2025,3
+affordability,KEN,Kenya,56.396,133,2025,3
+affordability,ETH,Ethiopia,56.39,134,2025,3
+affordability,NAM,Namibia,56.388,135,2025,3
+affordability,NGA,Nigeria,55.494,136,2025,3
+affordability,ATG,Antigua and Barbuda,55.176,137,2025,2
+affordability,SLE,Sierra Leone,53.358,138,2025,3
+affordability,BWA,Botswana,53.303,139,2025,3
+affordability,GNB,Guinea-Bissau,52.428,140,2025,3
+affordability,SYC,Seychelles,51.929,141,2025,3
+affordability,TGO,Togo,51.748,142,2025,3
+affordability,ZWE,Zimbabwe,50.577,143,2025,2
+affordability,RWA,Rwanda,49.674,144,2025,3
+affordability,TCD,Chad,49.433,145,2025,3
+affordability,BFA,Burkina Faso,48.295,146,2025,3
+affordability,COG,"Congo, Rep.",46.463,147,2025,3
+affordability,SYR,Syrian Arab Republic,46.3,148,2025,3
+affordability,SOM,"Somalia, Fed. Rep.",44.55,149,2025,2
+affordability,UGA,Uganda,44.396,150,2025,3
+affordability,MDG,Madagascar,44.224,151,2025,3
+affordability,LSO,Lesotho,43.371,152,2025,3
+affordability,LBR,Liberia,41.784,153,2025,3
+affordability,TZA,Tanzania,40.883,154,2025,3
+affordability,ZMB,Zambia,40.512,155,2025,3
+affordability,MWI,Malawi,37.435,156,2025,3
+affordability,SSD,South Sudan,37.108,157,2025,3
+affordability,BDI,Burundi,35.033,158,2025,3
+affordability,NER,Niger,34.401,159,2025,3
+affordability,CAF,Central African Republic,32.233,160,2025,3
+affordability,MOZ,Mozambique,32.21,161,2025,3
+affordability,COD,"Congo, Dem. Rep.",29.798,162,2025,3
+affordability,HTI,Haiti,23.944,163,2025,2
+disposable-income,USA,United States,98.408,1,2025,3
+disposable-income,CHE,Switzerland,96.483,2,2025,3
+disposable-income,LUX,Luxembourg,95.224,3,2025,2
+disposable-income,NOR,Norway,94.708,4,2025,2
+disposable-income,AUS,Australia,93.408,5,2025,2
+disposable-income,GBR,United Kingdom,92.254,6,2025,3
+disposable-income,CAN,Canada,92.114,7,2025,3
+disposable-income,IRL,Ireland,91.732,8,2025,2
+disposable-income,AUT,Austria,91.724,9,2025,3
+disposable-income,ISL,Iceland,91.526,10,2025,3
+disposable-income,SGP,Singapore,91.202,11,2025,2
+disposable-income,DEU,Germany,90.996,12,2025,3
+disposable-income,DNK,Denmark,90.912,13,2025,2
+disposable-income,NLD,Netherlands,90.497,14,2025,3
+disposable-income,SWE,Sweden,89.978,15,2025,3
+disposable-income,FIN,Finland,89.49,16,2025,3
+disposable-income,NZL,New Zealand,88.242,17,2025,2
+disposable-income,BEL,Belgium,88.237,18,2025,2
+disposable-income,ARE,United Arab Emirates,87.346,19,2025,2
+disposable-income,KOR,"Korea, Rep.",87.08,20,2025,3
+disposable-income,FRA,France,86.875,21,2025,2
+disposable-income,CYP,Cyprus,86.475,22,2025,3
+disposable-income,MLT,Malta,85.855,23,2025,3
+disposable-income,ITA,Italy,85.227,24,2025,3
+disposable-income,SYC,Seychelles,84.749,25,2025,2
+disposable-income,ESP,Spain,84.506,26,2025,3
+disposable-income,ISR,Israel,84.411,27,2025,3
+disposable-income,QAT,Qatar,84.066,28,2025,2
+disposable-income,JPN,Japan,83.981,29,2025,3
+disposable-income,SVN,Slovenia,83.472,30,2025,3
+disposable-income,KWT,Kuwait,80.886,31,2025,2
+disposable-income,BHR,Bahrain,79.325,32,2025,2
+disposable-income,CZE,Czechia,78.532,33,2025,3
+disposable-income,PRT,Portugal,78.498,34,2025,2
+disposable-income,EST,Estonia,78.001,35,2025,3
+disposable-income,GRC,Greece,77.702,36,2025,3
+disposable-income,LTU,Lithuania,77.306,37,2025,3
+disposable-income,URY,Uruguay,77.251,38,2025,2
+disposable-income,BGR,Bulgaria,76.475,39,2025,3
+disposable-income,BRN,Brunei Darussalam,76.074,40,2025,2
+disposable-income,LVA,Latvia,75.941,41,2025,3
+disposable-income,POL,Poland,75.181,42,2025,2
+disposable-income,SAU,Saudi Arabia,75.111,43,2025,2
+disposable-income,HUN,Hungary,74.891,44,2025,2
+disposable-income,CRI,Costa Rica,74.679,45,2025,3
+disposable-income,CHL,Chile,74.152,46,2025,3
+disposable-income,SVK,Slovak Republic,73.834,47,2025,3
+disposable-income,TUR,Turkiye,73.402,48,2025,3
+disposable-income,HRV,Croatia,72.156,49,2025,2
+disposable-income,ROU,Romania,71.464,50,2025,3
+disposable-income,OMN,Oman,71.316,51,2025,2
+disposable-income,PAN,Panama,70.974,52,2025,3
+disposable-income,RUS,Russian Federation,70.47,53,2025,2
+disposable-income,MYS,Malaysia,69.403,54,2025,3
+disposable-income,BRA,Brazil,69.137,55,2025,3
+disposable-income,CHN,China,68.04,56,2025,2
+disposable-income,ARG,Argentina,67.679,57,2025,3
+disposable-income,MDV,Maldives,67.54,58,2025,2
+disposable-income,ZAF,South Africa,67.167,59,2025,2
+disposable-income,BWA,Botswana,66.96,60,2025,2
+disposable-income,SRB,Serbia,66.638,61,2025,3
+disposable-income,NAM,Namibia,66.047,62,2025,2
+disposable-income,COL,Colombia,64.962,63,2025,3
+disposable-income,LBN,Lebanon,64.293,64,2025,2
+disposable-income,MEX,Mexico,63.826,65,2025,3
+disposable-income,MUS,Mauritius,63.76,66,2025,2
+disposable-income,DOM,Dominican Republic,63.627,67,2025,3
+disposable-income,MNE,Montenegro,62.879,68,2025,3
+disposable-income,BLR,Belarus,61.978,69,2025,3
+disposable-income,ECU,Ecuador,61.76,70,2025,3
+disposable-income,KAZ,Kazakhstan,61.496,71,2025,3
+disposable-income,THA,Thailand,60.526,72,2025,3
+disposable-income,PRY,Paraguay,60.088,73,2025,3
+disposable-income,PER,Peru,59.977,74,2025,3
+disposable-income,BIH,Bosnia and Herzegovina,58.957,75,2025,3
+disposable-income,MKD,North Macedonia,58.854,76,2025,3
+disposable-income,BOL,Bolivia,58.53,77,2025,3
+disposable-income,TUN,Tunisia,57.791,78,2025,3
+disposable-income,JAM,Jamaica,57.787,79,2025,2
+disposable-income,MDA,Moldova,57.528,80,2025,3
+disposable-income,BLZ,Belize,56.392,81,2025,2
+disposable-income,VNM,Viet Nam,55.797,82,2025,3
+disposable-income,SLV,El Salvador,55.335,83,2025,3
+disposable-income,GEO,Georgia,54.339,84,2025,3
+disposable-income,GTM,Guatemala,50.912,85,2025,2
+disposable-income,HND,Honduras,50.403,86,2025,3
+disposable-income,ALB,Albania,50.146,87,2025,3
+disposable-income,LKA,Sri Lanka,49.715,88,2025,3
+disposable-income,CPV,Cabo Verde,49.502,89,2025,2
+disposable-income,IRQ,Iraq,48.872,90,2025,2
+disposable-income,UZB,Uzbekistan,48.68,91,2025,2
+disposable-income,IRN,"Iran, Islamic Rep.",48.589,92,2025,2
+disposable-income,UKR,Ukraine,48.388,93,2025,3
+disposable-income,IDN,Indonesia,47.976,94,2025,3
+disposable-income,GAB,Gabon,46.91,95,2025,2
+disposable-income,EGY,"Egypt, Arab Rep.",46.846,96,2025,3
+disposable-income,TZA,Tanzania,46.652,97,2025,2
+disposable-income,SWZ,Eswatini,46.208,98,2025,2
+disposable-income,NIC,Nicaragua,46.187,99,2025,2
+disposable-income,MNG,Mongolia,46.164,100,2025,2
+disposable-income,PHL,Philippines,45.951,101,2025,3
+disposable-income,ARM,Armenia,45.347,102,2025,3
+disposable-income,KIR,Kiribati,45.252,103,2025,2
+disposable-income,GNQ,Equatorial Guinea,45.013,104,2025,2
+disposable-income,IND,India,43.871,105,2025,2
+disposable-income,MAR,Morocco,42.182,106,2025,2
+disposable-income,GHA,Ghana,42.126,107,2025,2
+disposable-income,DZA,Algeria,39.282,108,2025,2
+disposable-income,BTN,Bhutan,39.079,109,2025,2
+disposable-income,PAK,Pakistan,38.877,110,2025,3
+disposable-income,KGZ,Kyrgyz Republic,38.205,111,2025,3
+disposable-income,DJI,Djibouti,37.524,112,2025,2
+disposable-income,CMR,Cameroon,37.157,113,2025,2
+disposable-income,ZWE,Zimbabwe,36.898,114,2025,2
+disposable-income,LAO,Lao PDR,36.357,115,2025,2
+disposable-income,TGO,Togo,36.302,116,2025,3
+disposable-income,CIV,Cote d'Ivoire,36.178,117,2025,3
+disposable-income,SYR,Syrian Arab Republic,35.06,118,2025,2
+disposable-income,LSO,Lesotho,34.684,119,2025,2
+disposable-income,KEN,Kenya,34.437,120,2025,3
+disposable-income,UGA,Uganda,32.951,121,2025,3
+disposable-income,RWA,Rwanda,32.573,122,2025,2
+disposable-income,COG,"Congo, Rep.",31.005,123,2025,2
+disposable-income,GIN,Guinea,30.144,124,2025,2
+disposable-income,MRT,Mauritania,29.806,125,2025,3
+disposable-income,ZMB,Zambia,29.542,126,2025,2
+disposable-income,STP,Sao Tome and Principe,29.437,127,2025,2
+disposable-income,SOM,"Somalia, Fed. Rep.",29.22,128,2025,2
+disposable-income,SEN,Senegal,29.171,129,2025,3
+disposable-income,TJK,Tajikistan,28.1,130,2025,2
+disposable-income,BFA,Burkina Faso,27.755,131,2025,3
+disposable-income,KHM,Cambodia,27.677,132,2025,2
+disposable-income,SLE,Sierra Leone,27.082,133,2025,2
+disposable-income,BEN,Benin,26.841,134,2025,3
+disposable-income,GMB,"Gambia, The",25.307,135,2025,3
+disposable-income,MWI,Malawi,24.915,136,2025,2
+disposable-income,TCD,Chad,22.857,137,2025,3
+disposable-income,BGD,Bangladesh,22.851,138,2025,2
+disposable-income,NER,Niger,22.561,139,2025,3
+disposable-income,AGO,Angola,21.937,140,2025,2
+disposable-income,MOZ,Mozambique,21.819,141,2025,3
+disposable-income,ETH,Ethiopia,20.94,142,2025,3
+disposable-income,MLI,Mali,19.897,143,2025,3
+disposable-income,SDN,Sudan,18.185,144,2025,2
+disposable-income,COM,Comoros,17.911,145,2025,2
+disposable-income,BDI,Burundi,17.01,146,2025,2
+disposable-income,GNB,Guinea-Bissau,16.951,147,2025,3
+disposable-income,NPL,Nepal,13.327,148,2025,2
+disposable-income,CAF,Central African Republic,7.072,149,2025,2
+disposable-income,MDG,Madagascar,5.444,150,2025,2
+disposable-income,COD,"Congo, Dem. Rep.",2.892,151,2025,2
+food-burden,LUX,Luxembourg,97.286,1,2025,3
+food-burden,CHE,Switzerland,96.671,2,2025,3
+food-burden,IRL,Ireland,96.543,3,2025,3
+food-burden,QAT,Qatar,95.934,4,2025,2
+food-burden,AUT,Austria,95.533,5,2025,3
+food-burden,DNK,Denmark,95.146,6,2025,3
+food-burden,GBR,United Kingdom,95.137,7,2025,3
+food-burden,NOR,Norway,94.744,8,2025,3
+food-burden,CYP,Cyprus,94.655,9,2025,3
+food-burden,DEU,Germany,94.465,10,2025,3
+food-burden,ARE,United Arab Emirates,94.461,11,2025,3
+food-burden,NLD,Netherlands,94.047,12,2025,3
+food-burden,USA,United States,93.809,13,2025,3
+food-burden,ISL,Iceland,93.786,14,2025,3
+food-burden,BEL,Belgium,93.481,15,2025,3
+food-burden,CAN,Canada,93.259,16,2025,3
+food-burden,SWE,Sweden,93.185,17,2025,3
+food-burden,KOR,"Korea, Rep.",93.062,18,2025,3
+food-burden,SVN,Slovenia,92.414,19,2025,3
+food-burden,RUS,Russian Federation,92.356,20,2025,2
+food-burden,SGP,Singapore,92.284,21,2025,2
+food-burden,FRA,France,92.169,22,2025,3
+food-burden,FIN,Finland,92.075,23,2025,3
+food-burden,ITA,Italy,91.783,24,2025,3
+food-burden,AUS,Australia,91.529,25,2025,3
+food-burden,MLT,Malta,91.337,26,2025,3
+food-burden,KWT,Kuwait,90.394,27,2025,2
+food-burden,ESP,Spain,90.182,28,2025,3
+food-burden,POL,Poland,90.066,29,2025,3
+food-burden,CZE,Czechia,89.952,30,2025,3
+food-burden,JPN,Japan,88.67,31,2025,3
+food-burden,BLR,Belarus,87.857,32,2025,3
+food-burden,KAZ,Kazakhstan,86.542,33,2025,3
+food-burden,LTU,Lithuania,85.979,34,2025,3
+food-burden,MDV,Maldives,85.734,35,2025,3
+food-burden,SRB,Serbia,85.629,36,2025,3
+food-burden,HRV,Croatia,85.497,37,2025,3
+food-burden,EST,Estonia,85.48,38,2025,3
+food-burden,NZL,New Zealand,84.884,39,2025,2
+food-burden,ISR,Israel,84.709,40,2025,3
+food-burden,PRT,Portugal,84.622,41,2025,3
+food-burden,CHN,China,84.206,42,2025,2
+food-burden,JOR,Jordan,83.731,43,2025,2
+food-burden,TUR,Turkiye,83.08,44,2025,2
+food-burden,LVA,Latvia,83.075,45,2025,3
+food-burden,VNM,Viet Nam,82.819,46,2025,3
+food-burden,GRC,Greece,82.767,47,2025,3
+food-burden,MYS,Malaysia,82.288,48,2025,3
+food-burden,BGR,Bulgaria,81.806,49,2025,3
+food-burden,SVK,Slovak Republic,81.671,50,2025,3
+food-burden,BRA,Brazil,81.669,51,2025,3
+food-burden,LCA,St. Lucia,80.783,52,2025,2
+food-burden,THA,Thailand,80.637,53,2025,2
+food-burden,MNE,Montenegro,79.947,54,2025,3
+food-burden,ROU,Romania,78.355,55,2025,3
+food-burden,BIH,Bosnia and Herzegovina,78.35,56,2025,3
+food-burden,MKD,North Macedonia,77.873,57,2025,3
+food-burden,HUN,Hungary,77.843,58,2025,3
+food-burden,KNA,St. Kitts and Nevis,77.414,59,2025,2
+food-burden,TUN,Tunisia,77.392,60,2025,3
+food-burden,ATG,Antigua and Barbuda,77.258,61,2025,2
+food-burden,AZE,Azerbaijan,77.233,62,2025,3
+food-burden,SYC,Seychelles,76.836,63,2025,2
+food-burden,BLZ,Belize,76.519,64,2025,3
+food-burden,URY,Uruguay,76.013,65,2025,3
+food-burden,GUY,Guyana,75.644,66,2025,3
+food-burden,MDA,Moldova,75.533,67,2025,3
+food-burden,BOL,Bolivia,75.377,68,2025,3
+food-burden,MEX,Mexico,75.076,69,2025,3
+food-burden,GRD,Grenada,74.503,70,2025,3
+food-burden,CHL,Chile,74.316,71,2025,3
+food-burden,CRI,Costa Rica,74.056,72,2025,3
+food-burden,MUS,Mauritius,71.503,73,2025,3
+food-burden,PRY,Paraguay,71.029,74,2025,3
+food-burden,BTN,Bhutan,70.996,75,2025,2
+food-burden,UZB,Uzbekistan,70.899,76,2025,2
+food-burden,ECU,Ecuador,70.246,77,2025,3
+food-burden,MNG,Mongolia,69.649,78,2025,3
+food-burden,TTO,Trinidad and Tobago,69.303,79,2025,3
+food-burden,DMA,Dominica,68.979,80,2025,2
+food-burden,COL,Colombia,68.935,81,2025,3
+food-burden,LKA,Sri Lanka,68.928,82,2025,3
+food-burden,ZAF,South Africa,67.681,83,2025,3
+food-burden,KGZ,Kyrgyz Republic,67.341,84,2025,3
+food-burden,DOM,Dominican Republic,67.02,85,2025,3
+food-burden,MAR,Morocco,66.897,86,2025,2
+food-burden,PER,Peru,65.83,87,2025,3
+food-burden,NIC,Nicaragua,65.609,88,2025,2
+food-burden,GEO,Georgia,65.378,89,2025,2
+food-burden,ARG,Argentina,65.293,90,2025,2
+food-burden,IRQ,Iraq,63.781,91,2025,2
+food-burden,ALB,Albania,63.456,92,2025,3
+food-burden,PAN,Panama,61.639,93,2025,2
+food-burden,SUR,Suriname,61.592,94,2025,3
+food-burden,ARM,Armenia,61.167,95,2025,3
+food-burden,DZA,Algeria,61.144,96,2025,3
+food-burden,IDN,Indonesia,60.585,97,2025,3
+food-burden,IND,India,60.375,98,2025,2
+food-burden,IRN,"Iran, Islamic Rep.",60.356,99,2025,2
+food-burden,HND,Honduras,60.133,100,2025,3
+food-burden,NAM,Namibia,58.441,101,2025,3
+food-burden,LBN,Lebanon,57.729,102,2025,3
+food-burden,GAB,Gabon,57.414,103,2025,2
+food-burden,EGY,"Egypt, Arab Rep.",57.226,104,2025,3
+food-burden,BWA,Botswana,56.819,105,2025,3
+food-burden,CPV,Cabo Verde,55.659,106,2025,3
+food-burden,SLV,El Salvador,55.572,107,2025,2
+food-burden,UKR,Ukraine,55.53,108,2025,2
+food-burden,SYR,Syrian Arab Republic,54.51,109,2025,2
+food-burden,JAM,Jamaica,54.435,110,2025,3
+food-burden,PHL,Philippines,54.098,111,2025,3
+food-burden,FJI,Fiji,53.723,112,2025,3
+food-burden,PAK,Pakistan,53.057,113,2025,3
+food-burden,TJK,Tajikistan,51.808,114,2025,2
+food-burden,CIV,Cote d'Ivoire,49.587,115,2025,3
+food-burden,GTM,Guatemala,49.49,116,2025,3
+food-burden,BGD,Bangladesh,49.332,117,2025,3
+food-burden,SEN,Senegal,48.999,118,2025,3
+food-burden,NPL,Nepal,48.574,119,2025,3
+food-burden,TZA,Tanzania,47.792,120,2025,3
+food-burden,LAO,Lao PDR,46.655,121,2025,3
+food-burden,GIN,Guinea,46.412,122,2025,2
+food-burden,TGO,Togo,46.366,123,2025,3
+food-burden,GHA,Ghana,45.297,124,2025,3
+food-burden,BFA,Burkina Faso,43.016,125,2025,3
+food-burden,DJI,Djibouti,42.718,126,2025,3
+food-burden,KHM,Cambodia,42.541,127,2025,2
+food-burden,MLI,Mali,41.984,128,2025,3
+food-burden,GMB,"Gambia, The",41.965,129,2025,3
+food-burden,CMR,Cameroon,41.727,130,2025,3
+food-burden,UGA,Uganda,40.774,131,2025,3
+food-burden,RWA,Rwanda,40.756,132,2025,2
+food-burden,GNQ,Equatorial Guinea,40.43,133,2025,2
+food-burden,SWZ,Eswatini,38.706,134,2025,3
+food-burden,ZWE,Zimbabwe,37.678,135,2025,2
+food-burden,STP,Sao Tome and Principe,37.408,136,2025,3
+food-burden,LSO,Lesotho,34.465,137,2025,3
+food-burden,ZMB,Zambia,33.059,138,2025,3
+food-burden,MRT,Mauritania,32.833,139,2025,3
+food-burden,BEN,Benin,32.225,140,2025,3
+food-burden,COG,"Congo, Rep.",32.059,141,2025,2
+food-burden,NER,Niger,31.28,142,2025,3
+food-burden,KEN,Kenya,28.395,143,2025,3
+food-burden,LBR,Liberia,28.315,144,2025,3
+food-burden,TCD,Chad,28.058,145,2025,3
+food-burden,ETH,Ethiopia,27.142,146,2025,3
+food-burden,MOZ,Mozambique,24.471,147,2025,2
+food-burden,SLE,Sierra Leone,23.463,148,2025,3
+food-burden,GNB,Guinea-Bissau,22.865,149,2025,3
+food-burden,COM,Comoros,22.777,150,2025,3
+food-burden,BDI,Burundi,21.484,151,2025,3
+food-burden,NGA,Nigeria,21.349,152,2025,3
+food-burden,MDG,Madagascar,18.484,153,2025,3
+food-burden,MWI,Malawi,15.266,154,2025,3
+food-burden,AGO,Angola,14.441,155,2025,3
+food-burden,HTI,Haiti,9.161,156,2025,2
+food-burden,COD,"Congo, Dem. Rep.",8.23,157,2025,3
+food-burden,CAF,Central African Republic,6.777,158,2025,3
+food-burden,SSD,South Sudan,2.478,159,2025,3
+generational-prosperity,ETH,Ethiopia,93.446,1,2025,2
+generational-prosperity,BTN,Bhutan,88.56,2,2025,3
+generational-prosperity,RWA,Rwanda,86.957,3,2025,3
+generational-prosperity,KAZ,Kazakhstan,86.664,4,2025,3
+generational-prosperity,BGD,Bangladesh,86.412,5,2025,3
+generational-prosperity,IND,India,85.981,6,2025,3
+generational-prosperity,KHM,Cambodia,85.838,7,2025,3
+generational-prosperity,LAO,Lao PDR,81.816,8,2025,2
+generational-prosperity,CHN,China,80.972,9,2025,3
+generational-prosperity,ARM,Armenia,80.585,10,2025,3
+generational-prosperity,ALB,Albania,79.933,11,2025,3
+generational-prosperity,AZE,Azerbaijan,78.398,12,2025,2
+generational-prosperity,MNG,Mongolia,78.375,13,2025,2
+generational-prosperity,LTU,Lithuania,78.333,14,2025,3
+generational-prosperity,MDA,Moldova,78.274,15,2025,3
+generational-prosperity,ROU,Romania,77.059,16,2025,3
+generational-prosperity,BGR,Bulgaria,76.286,17,2025,3
+generational-prosperity,VNM,Viet Nam,75.987,18,2025,3
+generational-prosperity,BLR,Belarus,75.977,19,2025,3
+generational-prosperity,UZB,Uzbekistan,74.144,20,2025,2
+generational-prosperity,ZMB,Zambia,73.607,21,2025,2
+generational-prosperity,LVA,Latvia,73.487,22,2025,3
+generational-prosperity,MMR,Myanmar,73.476,23,2025,2
+generational-prosperity,GUY,Guyana,72.488,24,2025,2
+generational-prosperity,TJK,Tajikistan,72.46,25,2025,3
+generational-prosperity,RUS,Russian Federation,72.034,26,2025,3
+generational-prosperity,TKM,Turkmenistan,70.54,27,2025,2
+generational-prosperity,TUR,Turkiye,69.693,28,2025,3
+generational-prosperity,GEO,Georgia,69.132,29,2025,2
+generational-prosperity,UGA,Uganda,68.362,30,2025,3
+generational-prosperity,SWZ,Eswatini,68.343,31,2025,2
+generational-prosperity,SLE,Sierra Leone,67.801,32,2025,3
+generational-prosperity,MOZ,Mozambique,66.416,33,2025,3
+generational-prosperity,MWI,Malawi,66.191,34,2025,2
+generational-prosperity,BIH,Bosnia and Herzegovina,64.701,35,2025,3
+generational-prosperity,EST,Estonia,64.432,36,2025,3
+generational-prosperity,POL,Poland,63.739,37,2025,3
+generational-prosperity,UKR,Ukraine,63.325,38,2025,3
+generational-prosperity,PAN,Panama,63.252,39,2025,3
+generational-prosperity,SRB,Serbia,63.169,40,2025,3
+generational-prosperity,IDN,Indonesia,62.456,41,2025,3
+generational-prosperity,AGO,Angola,62.394,42,2025,2
+generational-prosperity,CPV,Cabo Verde,62.313,43,2025,2
+generational-prosperity,MYS,Malaysia,62.194,44,2025,3
+generational-prosperity,BWA,Botswana,61.141,45,2025,3
+generational-prosperity,NPL,Nepal,61.074,46,2025,2
+generational-prosperity,PER,Peru,60.482,47,2025,3
+generational-prosperity,NAM,Namibia,59.645,48,2025,3
+generational-prosperity,GHA,Ghana,59.338,49,2025,2
+generational-prosperity,TZA,Tanzania,58.405,50,2025,3
+generational-prosperity,LKA,Sri Lanka,58.354,51,2025,2
+generational-prosperity,SVK,Slovak Republic,57.387,52,2025,3
+generational-prosperity,DOM,Dominican Republic,56.967,53,2025,3
+generational-prosperity,HRV,Croatia,56.483,54,2025,3
+generational-prosperity,SOM,"Somalia, Fed. Rep.",56.386,55,2025,2
+generational-prosperity,MDV,Maldives,56.309,56,2025,2
+generational-prosperity,SYC,Seychelles,55.999,57,2025,3
+generational-prosperity,KOR,"Korea, Rep.",55.13,58,2025,3
+generational-prosperity,PHL,Philippines,55.045,59,2025,3
+generational-prosperity,MKD,North Macedonia,54.96,60,2025,3
+generational-prosperity,THA,Thailand,54.443,61,2025,3
+generational-prosperity,CRI,Costa Rica,52.944,62,2025,3
+generational-prosperity,MAR,Morocco,52.887,63,2025,3
+generational-prosperity,GIN,Guinea,52.73,64,2025,2
+generational-prosperity,IRL,Ireland,52.527,65,2025,3
+generational-prosperity,HUN,Hungary,52.305,66,2025,3
+generational-prosperity,ZWE,Zimbabwe,51.982,67,2025,2
+generational-prosperity,LSO,Lesotho,51.45,68,2025,3
+generational-prosperity,COL,Colombia,51.214,69,2025,3
+generational-prosperity,MUS,Mauritius,50.997,70,2025,3
+generational-prosperity,KGZ,Kyrgyz Republic,50.989,71,2025,2
+generational-prosperity,BFA,Burkina Faso,50.774,72,2025,3
+generational-prosperity,TUN,Tunisia,50.738,73,2025,3
+generational-prosperity,CIV,Cote d'Ivoire,50.431,74,2025,2
+generational-prosperity,CHL,Chile,50.413,75,2025,3
+generational-prosperity,NIC,Nicaragua,49.917,76,2025,3
+generational-prosperity,GNB,Guinea-Bissau,49.111,77,2025,3
+generational-prosperity,SGP,Singapore,49.022,78,2025,3
+generational-prosperity,MNE,Montenegro,48.974,79,2025,2
+generational-prosperity,NER,Niger,48.547,80,2025,3
+generational-prosperity,NGA,Nigeria,48.304,81,2025,2
+generational-prosperity,MLT,Malta,48.287,82,2025,3
+generational-prosperity,EGY,"Egypt, Arab Rep.",48.207,83,2025,3
+generational-prosperity,MHL,Marshall Islands,48.114,84,2025,2
+generational-prosperity,TCD,Chad,47.528,85,2025,2
+generational-prosperity,AFG,Afghanistan,46.853,86,2025,2
+generational-prosperity,PRY,Paraguay,46.2,87,2025,3
+generational-prosperity,PAK,Pakistan,45.9,88,2025,3
+generational-prosperity,SEN,Senegal,45.745,89,2025,3
+generational-prosperity,STP,Sao Tome and Principe,45.734,90,2025,2
+generational-prosperity,SVN,Slovenia,45.45,91,2025,3
+generational-prosperity,KEN,Kenya,45.418,92,2025,3
+generational-prosperity,GNQ,Equatorial Guinea,44.453,93,2025,2
+generational-prosperity,COD,"Congo, Dem. Rep.",44.222,94,2025,3
+generational-prosperity,CMR,Cameroon,43.856,95,2025,3
+generational-prosperity,CZE,Czechia,42.993,96,2025,3
+generational-prosperity,SAU,Saudi Arabia,42.931,97,2025,3
+generational-prosperity,TGO,Togo,42.857,98,2025,3
+generational-prosperity,DZA,Algeria,42.683,99,2025,3
+generational-prosperity,SUR,Suriname,42.564,100,2025,2
+generational-prosperity,GTM,Guatemala,42.438,101,2025,3
+generational-prosperity,HND,Honduras,42.359,102,2025,3
+generational-prosperity,TTO,Trinidad and Tobago,42.283,103,2025,2
+generational-prosperity,GMB,"Gambia, The",42.138,104,2025,2
+generational-prosperity,URY,Uruguay,42.109,105,2025,2
+generational-prosperity,MLI,Mali,41.904,106,2025,3
+generational-prosperity,CUB,Cuba,41.845,107,2025,2
+generational-prosperity,BOL,Bolivia,41.634,108,2025,3
+generational-prosperity,BRA,Brazil,41.441,109,2025,3
+generational-prosperity,BDI,Burundi,41.355,110,2025,3
+generational-prosperity,IRN,"Iran, Islamic Rep.",41.135,111,2025,3
+generational-prosperity,VCT,St. Vincent and the Grenadines,41.034,112,2025,2
+generational-prosperity,CAF,Central African Republic,40.149,113,2025,2
+generational-prosperity,SLV,El Salvador,39.454,114,2025,3
+generational-prosperity,NOR,Norway,39.123,115,2025,3
+generational-prosperity,LBR,Liberia,39.068,116,2025,2
+generational-prosperity,ECU,Ecuador,39.056,117,2025,3
+generational-prosperity,ZAF,South Africa,38.793,118,2025,3
+generational-prosperity,CYP,Cyprus,38.265,119,2025,3
+generational-prosperity,MRT,Mauritania,38.048,120,2025,3
+generational-prosperity,COM,Comoros,37.995,121,2025,3
+generational-prosperity,BRN,Brunei Darussalam,37.87,122,2025,3
+generational-prosperity,BEN,Benin,37.821,123,2025,3
+generational-prosperity,KNA,St. Kitts and Nevis,37.744,124,2025,2
+generational-prosperity,ISR,Israel,37.302,125,2025,3
+generational-prosperity,TUV,Tuvalu,37.118,126,2025,2
+generational-prosperity,QAT,Qatar,37.014,127,2025,2
+generational-prosperity,NZL,New Zealand,36.701,128,2025,3
+generational-prosperity,JOR,Jordan,36.694,129,2025,2
+generational-prosperity,OMN,Oman,36.647,130,2025,3
+generational-prosperity,WSM,Samoa,36.401,131,2025,2
+generational-prosperity,GRD,Grenada,36.206,132,2025,2
+generational-prosperity,PNG,Papua New Guinea,36.08,133,2025,2
+generational-prosperity,PLW,Palau,35.334,134,2025,2
+generational-prosperity,SWE,Sweden,34.835,135,2025,3
+generational-prosperity,COG,"Congo, Rep.",34.797,136,2025,3
+generational-prosperity,AUS,Australia,34.777,137,2025,3
+generational-prosperity,USA,United States,34.393,138,2025,3
+generational-prosperity,IRQ,Iraq,34.324,139,2025,2
+generational-prosperity,PRT,Portugal,34.208,140,2025,3
+generational-prosperity,DNK,Denmark,34.043,141,2025,3
+generational-prosperity,FJI,Fiji,33.32,142,2025,2
+generational-prosperity,ARG,Argentina,33.077,143,2025,3
+generational-prosperity,TON,Tonga,33.062,144,2025,3
+generational-prosperity,NRU,Naoero,32.846,145,2025,2
+generational-prosperity,TLS,Timor-Leste,32.679,146,2025,3
+generational-prosperity,KWT,Kuwait,32.638,147,2025,2
+generational-prosperity,FIN,Finland,32.607,148,2025,3
+generational-prosperity,GRC,Greece,32.413,149,2025,3
+generational-prosperity,ISL,Iceland,32.297,150,2025,3
+generational-prosperity,BEL,Belgium,32.294,151,2025,3
+generational-prosperity,CAN,Canada,31.975,152,2025,3
+generational-prosperity,LUX,Luxembourg,31.733,153,2025,3
+generational-prosperity,BHR,Bahrain,31.593,154,2025,3
+generational-prosperity,ESP,Spain,31.522,155,2025,3
+generational-prosperity,CHE,Switzerland,31.522,155,2025,3
+generational-prosperity,KIR,Kiribati,30.962,157,2025,2
+generational-prosperity,FRA,France,30.889,158,2025,3
+generational-prosperity,GBR,United Kingdom,30.862,159,2025,3
+generational-prosperity,LCA,St. Lucia,30.427,160,2025,2
+generational-prosperity,NLD,Netherlands,30.307,161,2025,3
+generational-prosperity,DEU,Germany,29.968,162,2025,3
+generational-prosperity,ATG,Antigua and Barbuda,29.865,163,2025,2
+generational-prosperity,AND,Andorra,29.461,164,2025,2
+generational-prosperity,AUT,Austria,29.446,165,2025,3
+generational-prosperity,SMR,San Marino,29.019,166,2025,2
+generational-prosperity,BLZ,Belize,28.749,167,2025,3
+generational-prosperity,JPN,Japan,28.71,168,2025,3
+generational-prosperity,FSM,"Micronesia, Fed. Sts.",28.161,169,2025,2
+generational-prosperity,SLB,Solomon Islands,28.078,170,2025,2
+generational-prosperity,ARE,United Arab Emirates,28.058,171,2025,2
+generational-prosperity,GAB,Gabon,27.593,172,2025,3
+generational-prosperity,LBN,Lebanon,27.174,173,2025,3
+generational-prosperity,MDG,Madagascar,26.97,174,2025,3
+generational-prosperity,MEX,Mexico,26.783,175,2025,3
+generational-prosperity,DMA,Dominica,26.778,176,2025,2
+generational-prosperity,ITA,Italy,26.744,177,2025,3
+generational-prosperity,VUT,Vanuatu,26.459,178,2025,2
+generational-prosperity,HTI,Haiti,25.857,179,2025,3
+generational-prosperity,BRB,Barbados,24.265,180,2025,2
+generational-prosperity,JAM,Jamaica,24.146,181,2025,2
+generational-prosperity,BHS,"Bahamas, The",22.169,182,2025,3
+generational-prosperity,SDN,Sudan,19.43,183,2025,3
+generational-prosperity,LBY,Libya,17.069,184,2025,2
+housing-burden,TJK,Tajikistan,88.193,1,2025,2
+housing-burden,KGZ,Kyrgyz Republic,86.724,2,2025,3
+housing-burden,DZA,Algeria,85.585,3,2025,3
+housing-burden,THA,Thailand,84.991,4,2025,3
+housing-burden,UZB,Uzbekistan,84.724,5,2025,3
+housing-burden,SUR,Suriname,83.145,6,2025,3
+housing-burden,EGY,"Egypt, Arab Rep.",82.552,7,2025,3
+housing-burden,AZE,Azerbaijan,80.287,8,2025,2
+housing-burden,BLR,Belarus,80.188,9,2025,3
+housing-burden,IND,India,79.014,10,2025,3
+housing-burden,FJI,Fiji,78.715,11,2025,3
+housing-burden,ARG,Argentina,78.192,12,2025,3
+housing-burden,TUN,Tunisia,77.877,13,2025,3
+housing-burden,BIH,Bosnia and Herzegovina,77.635,14,2025,3
+housing-burden,NIC,Nicaragua,77.31,15,2025,3
+housing-burden,MYS,Malaysia,76.751,16,2025,3
+housing-burden,ARM,Armenia,75.952,17,2025,3
+housing-burden,TTO,Trinidad and Tobago,75.683,18,2025,3
+housing-burden,TUR,Turkiye,75.51,19,2025,3
+housing-burden,GEO,Georgia,74.621,20,2025,3
+housing-burden,GMB,"Gambia, The",73.554,21,2025,3
+housing-burden,IDN,Indonesia,72.95,22,2025,3
+housing-burden,DOM,Dominican Republic,72.905,23,2025,3
+housing-burden,ALB,Albania,71.757,24,2025,3
+housing-burden,OMN,Oman,71.578,25,2025,3
+housing-burden,MDA,Moldova,71.132,26,2025,2
+housing-burden,SLE,Sierra Leone,70.948,27,2025,3
+housing-burden,BDI,Burundi,70.932,28,2025,3
+housing-burden,LKA,Sri Lanka,70.91,29,2025,3
+housing-burden,GIN,Guinea,70.741,30,2025,3
+housing-burden,MNE,Montenegro,70.687,31,2025,3
+housing-burden,LTU,Lithuania,70.584,32,2025,3
+housing-burden,GHA,Ghana,70.452,33,2025,3
+housing-burden,BTN,Bhutan,70.446,34,2025,3
+housing-burden,BGR,Bulgaria,70.354,35,2025,3
+housing-burden,CRI,Costa Rica,70.301,36,2025,3
+housing-burden,MNG,Mongolia,69.97,37,2025,3
+housing-burden,SRB,Serbia,69.633,38,2025,3
+housing-burden,UKR,Ukraine,69.564,39,2025,2
+housing-burden,SAU,Saudi Arabia,69.076,40,2025,3
+housing-burden,POL,Poland,68.899,41,2025,3
+housing-burden,MLT,Malta,68.612,42,2025,3
+housing-burden,PRY,Paraguay,68.057,43,2025,3
+housing-burden,HRV,Croatia,67.884,44,2025,3
+housing-burden,ROU,Romania,67.825,45,2025,3
+housing-burden,MKD,North Macedonia,67.762,46,2025,3
+housing-burden,CMR,Cameroon,67.723,47,2025,3
+housing-burden,LSO,Lesotho,67.7,48,2025,3
+housing-burden,LBN,Lebanon,67.578,49,2025,3
+housing-burden,KAZ,Kazakhstan,67.514,50,2025,3
+housing-burden,VNM,Viet Nam,66.473,51,2025,3
+housing-burden,COL,Colombia,66.461,52,2025,3
+housing-burden,MAR,Morocco,66.278,53,2025,3
+housing-burden,KWT,Kuwait,65.89,54,2025,3
+housing-burden,BRN,Brunei Darussalam,65.751,55,2025,3
+housing-burden,BRA,Brazil,65.747,56,2025,3
+housing-burden,TGO,Togo,65.318,57,2025,3
+housing-burden,SYR,Syrian Arab Republic,65.074,58,2025,3
+housing-burden,NPL,Nepal,64.899,59,2025,3
+housing-burden,CHL,Chile,64.038,60,2025,3
+housing-burden,LCA,St. Lucia,63.985,61,2025,3
+housing-burden,AGO,Angola,63.657,62,2025,3
+housing-burden,JAM,Jamaica,63.463,63,2025,3
+housing-burden,VCT,St. Vincent and the Grenadines,63.297,64,2025,3
+housing-burden,SVN,Slovenia,63.268,65,2025,3
+housing-burden,KOR,"Korea, Rep.",63.187,66,2025,3
+housing-burden,HND,Honduras,63.111,67,2025,2
+housing-burden,CYP,Cyprus,63.093,68,2025,3
+housing-burden,RWA,Rwanda,62.9,69,2025,3
+housing-burden,CIV,Cote d'Ivoire,62.75,70,2025,3
+housing-burden,URY,Uruguay,62.714,71,2025,3
+housing-burden,MUS,Mauritius,62.284,72,2025,3
+housing-burden,KEN,Kenya,61.724,73,2025,3
+housing-burden,SLV,El Salvador,61.616,74,2025,3
+housing-burden,LVA,Latvia,61.601,75,2025,3
+housing-burden,GNB,Guinea-Bissau,61.575,76,2025,3
+housing-burden,MOZ,Mozambique,61.56,77,2025,3
+housing-burden,PRT,Portugal,61.302,78,2025,3
+housing-burden,EST,Estonia,61.016,79,2025,3
+housing-burden,BEN,Benin,61.015,80,2025,3
+housing-burden,SGP,Singapore,60.985,81,2025,3
+housing-burden,SOM,"Somalia, Fed. Rep.",60.965,82,2025,3
+housing-burden,SEN,Senegal,60.931,83,2025,3
+housing-burden,NGA,Nigeria,60.829,84,2025,3
+housing-burden,PHL,Philippines,60.523,85,2025,3
+housing-burden,GUY,Guyana,60.344,86,2025,3
+housing-burden,ZAF,South Africa,59.992,87,2025,3
+housing-burden,MEX,Mexico,58.674,88,2025,3
+housing-burden,PAN,Panama,58.609,89,2025,3
+housing-burden,SWZ,Eswatini,58.226,90,2025,3
+housing-burden,GTM,Guatemala,58.177,91,2025,3
+housing-burden,LAO,Lao PDR,58.152,92,2025,3
+housing-burden,ZMB,Zambia,57.866,93,2025,3
+housing-burden,NER,Niger,57.79,94,2025,3
+housing-burden,CHN,China,57.599,95,2025,3
+housing-burden,MDG,Madagascar,57.586,96,2025,3
+housing-burden,QAT,Qatar,57.485,97,2025,3
+housing-burden,NOR,Norway,57.475,98,2025,3
+housing-burden,CZE,Czechia,57.359,99,2025,3
+housing-burden,BGD,Bangladesh,57.326,100,2025,3
+housing-burden,BOL,Bolivia,57.316,101,2025,3
+housing-burden,MLI,Mali,57.132,102,2025,3
+housing-burden,MRT,Mauritania,57.054,103,2025,3
+housing-burden,COM,Comoros,56.967,104,2025,3
+housing-burden,BWA,Botswana,56.934,105,2025,3
+housing-burden,KHM,Cambodia,56.565,106,2025,3
+housing-burden,ITA,Italy,55.838,107,2025,3
+housing-burden,ESP,Spain,55.791,108,2025,3
+housing-burden,USA,United States,55.782,109,2025,3
+housing-burden,AUT,Austria,55.67,110,2025,3
+housing-burden,DJI,Djibouti,55.546,111,2025,3
+housing-burden,SWE,Sweden,55.445,112,2025,3
+housing-burden,BEL,Belgium,55.389,113,2025,3
+housing-burden,BLZ,Belize,55.337,114,2025,3
+housing-burden,DEU,Germany,55.259,115,2025,3
+housing-burden,SDN,Sudan,55.155,116,2025,3
+housing-burden,LUX,Luxembourg,54.974,117,2025,3
+housing-burden,ECU,Ecuador,54.85,118,2025,3
+housing-burden,GRD,Grenada,54.593,119,2025,2
+housing-burden,NLD,Netherlands,54.144,120,2025,3
+housing-burden,GAB,Gabon,53.871,121,2025,3
+housing-burden,ISL,Iceland,53.766,122,2025,3
+housing-burden,AUS,Australia,53.381,123,2025,3
+housing-burden,LBR,Liberia,52.845,124,2025,3
+housing-burden,FRA,France,52.716,125,2025,3
+housing-burden,PER,Peru,52.689,126,2025,3
+housing-burden,JPN,Japan,52.505,127,2025,3
+housing-burden,GNQ,Equatorial Guinea,52.483,128,2025,3
+housing-burden,DNK,Denmark,52.287,129,2025,3
+housing-burden,SVK,Slovak Republic,52.273,130,2025,3
+housing-burden,MWI,Malawi,52.185,131,2025,3
+housing-burden,IRQ,Iraq,51.161,132,2025,3
+housing-burden,BHR,Bahrain,50.957,133,2025,2
+housing-burden,ETH,Ethiopia,50.863,134,2025,3
+housing-burden,JOR,Jordan,50.856,135,2025,2
+housing-burden,GBR,United Kingdom,50.841,136,2025,3
+housing-burden,CAF,Central African Republic,50.817,137,2025,3
+housing-burden,FIN,Finland,50.776,138,2025,3
+housing-burden,CAN,Canada,50.761,139,2025,3
+housing-burden,ATG,Antigua and Barbuda,50.175,140,2025,3
+housing-burden,PAK,Pakistan,50.037,141,2025,3
+housing-burden,CHE,Switzerland,49.832,142,2025,3
+housing-burden,SSD,South Sudan,49.472,143,2025,3
+housing-burden,NZL,New Zealand,49.357,144,2025,3
+housing-burden,BFA,Burkina Faso,49.185,145,2025,3
+housing-burden,ARE,United Arab Emirates,48.144,146,2025,3
+housing-burden,IRL,Ireland,46.734,147,2025,3
+housing-burden,TCD,Chad,46.197,148,2025,3
+housing-burden,HUN,Hungary,45.638,149,2025,2
+housing-burden,DMA,Dominica,45.084,150,2025,2
+housing-burden,COG,"Congo, Rep.",44.095,151,2025,3
+housing-burden,COD,"Congo, Dem. Rep.",43.061,152,2025,3
+housing-burden,GRC,Greece,41.276,153,2025,2
+housing-burden,UGA,Uganda,40.447,154,2025,3
+housing-burden,NAM,Namibia,39.647,155,2025,3
+housing-burden,STP,Sao Tome and Principe,39.622,156,2025,3
+housing-burden,MDV,Maldives,37.814,157,2025,3
+housing-burden,CPV,Cabo Verde,35.205,158,2025,3
+housing-burden,SYC,Seychelles,33.874,159,2025,3
+housing-burden,TZA,Tanzania,32.844,160,2025,3
+housing-burden,ZWE,Zimbabwe,31.361,161,2025,3
+housing-burden,ISR,Israel,28.147,162,2025,2
+housing-burden,KNA,St. Kitts and Nevis,27.881,163,2025,2
+human-progress,LUX,Luxembourg,98.755,1,2025,5
+human-progress,NOR,Norway,98.156,2,2025,5
+human-progress,SWE,Sweden,97.842,3,2025,5
+human-progress,AND,Andorra,97.813,4,2025,4
+human-progress,SGP,Singapore,97.439,5,2025,5
+human-progress,ISL,Iceland,97.122,6,2025,5
+human-progress,ITA,Italy,96.993,7,2025,6
+human-progress,CHE,Switzerland,96.808,8,2025,5
+human-progress,FIN,Finland,96.697,9,2025,5
+human-progress,JPN,Japan,96.553,10,2025,5
+human-progress,SVN,Slovenia,96.373,11,2025,5
+human-progress,IRL,Ireland,96.187,12,2025,5
+human-progress,ESP,Spain,96.146,13,2025,6
+human-progress,KOR,"Korea, Rep.",95.795,14,2025,5
+human-progress,AUT,Austria,95.666,15,2025,5
+human-progress,DNK,Denmark,95.523,16,2025,5
+human-progress,NLD,Netherlands,95.511,17,2025,5
+human-progress,BEL,Belgium,95.387,18,2025,5
+human-progress,AUS,Australia,95.383,19,2025,5
+human-progress,EST,Estonia,94.857,20,2025,5
+human-progress,ARE,United Arab Emirates,94.762,21,2025,5
+human-progress,ISR,Israel,94.695,22,2025,5
+human-progress,DEU,Germany,94.5,23,2025,5
+human-progress,FRA,France,94.432,24,2025,5
+human-progress,CZE,Czechia,94.303,25,2025,5
+human-progress,PRT,Portugal,94.259,26,2025,5
+human-progress,MLT,Malta,94.043,27,2025,5
+human-progress,CAN,Canada,93.215,28,2025,5
+human-progress,CYP,Cyprus,93.21,29,2025,5
+human-progress,GBR,United Kingdom,93.163,30,2025,5
+human-progress,GRC,Greece,92.752,31,2025,5
+human-progress,QAT,Qatar,92.634,32,2025,4
+human-progress,LVA,Latvia,92.287,33,2025,5
+human-progress,LTU,Lithuania,92.077,34,2025,5
+human-progress,POL,Poland,91.785,35,2025,5
+human-progress,SAU,Saudi Arabia,91.352,36,2025,5
+human-progress,NZL,New Zealand,91.339,37,2025,4
+human-progress,USA,United States,91.29,38,2025,5
+human-progress,BLR,Belarus,91.259,39,2025,6
+human-progress,SMR,San Marino,90.937,40,2025,5
+human-progress,HRV,Croatia,90.479,41,2025,5
+human-progress,BHR,Bahrain,90.32,42,2025,5
+human-progress,MNE,Montenegro,89.891,43,2025,5
+human-progress,URY,Uruguay,89.574,44,2025,6
+human-progress,CHL,Chile,89.153,45,2025,5
+human-progress,HUN,Hungary,88.854,46,2025,4
+human-progress,KWT,Kuwait,88.832,47,2025,4
+human-progress,RUS,Russian Federation,88.795,48,2025,6
+human-progress,TUR,Turkiye,88.47,49,2025,6
+human-progress,SVK,Slovak Republic,87.798,50,2025,5
+human-progress,ALB,Albania,87.784,51,2025,6
+human-progress,ARG,Argentina,87.669,52,2025,6
+human-progress,SRB,Serbia,87.231,53,2025,6
+human-progress,CHN,China,86.934,54,2025,5
+human-progress,MDV,Maldives,86.871,55,2025,6
+human-progress,MKD,North Macedonia,86.808,56,2025,5
+human-progress,CRI,Costa Rica,86.683,57,2025,5
+human-progress,BGR,Bulgaria,86.679,58,2025,5
+human-progress,ROU,Romania,86.26,59,2025,6
+human-progress,OMN,Oman,85.97,60,2025,5
+human-progress,GEO,Georgia,85.933,61,2025,6
+human-progress,ARM,Armenia,85.439,62,2025,6
+human-progress,CUB,Cuba,85.394,63,2025,4
+human-progress,KAZ,Kazakhstan,85.17,64,2025,5
+human-progress,MYS,Malaysia,84.714,65,2025,6
+human-progress,PAN,Panama,84.153,66,2025,5
+human-progress,THA,Thailand,84.015,67,2025,6
+human-progress,MEX,Mexico,84,68,2025,6
+human-progress,BRN,Brunei Darussalam,83.773,69,2025,4
+human-progress,BIH,Bosnia and Herzegovina,83.338,70,2025,5
+human-progress,LKA,Sri Lanka,83.313,71,2025,6
+human-progress,COL,Colombia,83.22,72,2025,6
+human-progress,BRA,Brazil,83.184,73,2025,6
+human-progress,ATG,Antigua and Barbuda,82.965,74,2025,4
+human-progress,PER,Peru,82.76,75,2025,6
+human-progress,MNG,Mongolia,82.378,76,2025,6
+human-progress,ECU,Ecuador,81.255,77,2025,6
+human-progress,UZB,Uzbekistan,80.953,78,2025,6
+human-progress,VNM,Viet Nam,80.441,79,2025,6
+human-progress,IRN,"Iran, Islamic Rep.",80.361,80,2025,6
+human-progress,TON,Tonga,80.096,81,2025,6
+human-progress,BRB,Barbados,80.028,82,2025,4
+human-progress,UKR,Ukraine,79.81,83,2025,5
+human-progress,IDN,Indonesia,79.167,84,2025,6
+human-progress,MUS,Mauritius,78.722,85,2025,5
+human-progress,AZE,Azerbaijan,78.64,86,2025,5
+human-progress,MDA,Moldova,78.286,87,2025,5
+human-progress,PRY,Paraguay,77.768,88,2025,6
+human-progress,TUN,Tunisia,77.75,89,2025,5
+human-progress,JOR,Jordan,77.422,90,2025,5
+human-progress,GUY,Guyana,77.376,91,2025,5
+human-progress,KNA,St. Kitts and Nevis,77.027,92,2025,4
+human-progress,CPV,Cabo Verde,76.846,93,2025,5
+human-progress,BOL,Bolivia,76.816,94,2025,6
+human-progress,DOM,Dominican Republic,76.349,95,2025,6
+human-progress,PLW,Palau,76.061,96,2025,5
+human-progress,VCT,St. Vincent and the Grenadines,75.824,97,2025,4
+human-progress,TTO,Trinidad and Tobago,75.71,98,2025,4
+human-progress,GRD,Grenada,75.158,99,2025,4
+human-progress,BHS,"Bahamas, The",74.791,100,2025,4
+human-progress,SUR,Suriname,74.294,101,2025,5
+human-progress,EGY,"Egypt, Arab Rep.",74.185,102,2025,6
+human-progress,DZA,Algeria,74.044,103,2025,4
+human-progress,NRU,Naoero,73.954,104,2025,5
+human-progress,PHL,Philippines,73.877,105,2025,6
+human-progress,BLZ,Belize,73.696,106,2025,5
+human-progress,TKM,Turkmenistan,73.505,107,2025,5
+human-progress,BTN,Bhutan,73.461,108,2025,6
+human-progress,KGZ,Kyrgyz Republic,73.048,109,2025,5
+human-progress,SLV,El Salvador,72.952,110,2025,6
+human-progress,LBN,Lebanon,72.93,111,2025,6
+human-progress,JAM,Jamaica,72.623,112,2025,5
+human-progress,IRQ,Iraq,72.579,113,2025,5
+human-progress,LCA,St. Lucia,72.213,114,2025,4
+human-progress,MHL,Marshall Islands,71.925,115,2025,6
+human-progress,SYC,Seychelles,71.708,116,2025,4
+human-progress,FJI,Fiji,71.617,117,2025,5
+human-progress,ZAF,South Africa,70.838,118,2025,6
+human-progress,IND,India,70.294,119,2025,6
+human-progress,VUT,Vanuatu,69.846,120,2025,6
+human-progress,MAR,Morocco,69.696,121,2025,4
+human-progress,DMA,Dominica,69.51,122,2025,4
+human-progress,TUV,Tuvalu,69.246,123,2025,5
+human-progress,WSM,Samoa,69.226,124,2025,4
+human-progress,KIR,Kiribati,67.976,125,2025,6
+human-progress,NPL,Nepal,67.915,126,2025,6
+human-progress,BGD,Bangladesh,66.814,127,2025,6
+human-progress,TJK,Tajikistan,66.525,128,2025,5
+human-progress,GTM,Guatemala,65.826,129,2025,6
+human-progress,GAB,Gabon,65.588,130,2025,5
+human-progress,NIC,Nicaragua,64.848,131,2025,4
+human-progress,HND,Honduras,64.834,132,2025,6
+human-progress,NAM,Namibia,63.998,133,2025,5
+human-progress,STP,Sao Tome and Principe,63.704,134,2025,4
+human-progress,LAO,Lao PDR,61.458,135,2025,6
+human-progress,SYR,Syrian Arab Republic,60.728,136,2025,6
+human-progress,BWA,Botswana,60.121,137,2025,4
+human-progress,KHM,Cambodia,58.695,138,2025,5
+human-progress,SWZ,Eswatini,58.585,139,2025,4
+human-progress,GHA,Ghana,58.325,140,2025,5
+human-progress,MMR,Myanmar,58.09,141,2025,4
+human-progress,COM,Comoros,57.687,142,2025,6
+human-progress,GNQ,Equatorial Guinea,56.935,143,2025,4
+human-progress,GMB,"Gambia, The",56.453,144,2025,6
+human-progress,TLS,Timor-Leste,56.019,145,2025,5
+human-progress,PNG,Papua New Guinea,53.111,146,2025,5
+human-progress,MRT,Mauritania,52.96,147,2025,6
+human-progress,KEN,Kenya,50.417,148,2025,5
+human-progress,AGO,Angola,50.092,149,2025,5
+human-progress,CIV,Cote d'Ivoire,49.866,150,2025,6
+human-progress,SEN,Senegal,49.822,151,2025,6
+human-progress,PAK,Pakistan,49.656,152,2025,6
+human-progress,RWA,Rwanda,49.607,153,2025,6
+human-progress,TGO,Togo,48.709,154,2025,6
+human-progress,ZWE,Zimbabwe,48.434,155,2025,5
+human-progress,LSO,Lesotho,46.032,156,2025,4
+human-progress,TZA,Tanzania,45.893,157,2025,5
+human-progress,ETH,Ethiopia,45.34,158,2025,5
+human-progress,UGA,Uganda,44.35,159,2025,5
+human-progress,SLE,Sierra Leone,44.23,160,2025,5
+human-progress,CMR,Cameroon,44.027,161,2025,5
+human-progress,GNB,Guinea-Bissau,42.047,162,2025,5
+human-progress,BEN,Benin,41.713,163,2025,6
+human-progress,ZMB,Zambia,41.041,164,2025,6
+human-progress,NGA,Nigeria,40.888,165,2025,6
+human-progress,AFG,Afghanistan,38.952,166,2025,5
+human-progress,SDN,Sudan,35.708,167,2025,4
+human-progress,MLI,Mali,34.663,168,2025,6
+human-progress,MWI,Malawi,34.384,169,2025,6
+human-progress,COD,"Congo, Dem. Rep.",33.371,170,2025,6
+human-progress,MDG,Madagascar,32.779,171,2025,6
+human-progress,BFA,Burkina Faso,32.344,172,2025,6
+human-progress,MOZ,Mozambique,30.449,173,2025,5
+human-progress,LBR,Liberia,29.388,174,2025,4
+human-progress,BDI,Burundi,29.346,175,2025,6
+human-progress,TCD,Chad,26.343,176,2025,6
+human-progress,SOM,"Somalia, Fed. Rep.",24.175,177,2025,5
+human-progress,NER,Niger,22.396,178,2025,6
+human-progress,CAF,Central African Republic,20.567,179,2025,5
+human-survival,SMR,San Marino,100,1,2025,5
+human-survival,BLR,Belarus,99.434,2,2025,6
+human-survival,LUX,Luxembourg,99.255,3,2025,6
+human-survival,FIN,Finland,99.248,4,2025,6
+human-survival,JPN,Japan,99.195,5,2025,6
+human-survival,EST,Estonia,99.17,6,2025,6
+human-survival,SWE,Sweden,99.091,7,2025,6
+human-survival,AND,Andorra,99.031,8,2025,5
+human-survival,NOR,Norway,98.867,9,2025,6
+human-survival,SVN,Slovenia,98.808,10,2025,6
+human-survival,KOR,"Korea, Rep.",98.737,11,2025,6
+human-survival,ITA,Italy,98.714,12,2025,6
+human-survival,MCO,Monaco,98.697,13,2025,5
+human-survival,SGP,Singapore,98.697,13,2025,5
+human-survival,ISL,Iceland,98.579,15,2025,6
+human-survival,CZE,Czechia,98.518,16,2025,6
+human-survival,ISR,Israel,98.174,17,2025,6
+human-survival,PRT,Portugal,97.957,18,2025,6
+human-survival,AUS,Australia,97.868,19,2025,6
+human-survival,ESP,Spain,97.773,20,2025,6
+human-survival,BEL,Belgium,97.688,21,2025,6
+human-survival,DEU,Germany,97.645,22,2025,6
+human-survival,CHE,Switzerland,97.566,23,2025,6
+human-survival,AUT,Austria,97.516,24,2025,6
+human-survival,GRC,Greece,97.512,25,2025,6
+human-survival,DNK,Denmark,97.424,26,2025,6
+human-survival,LTU,Lithuania,97.299,27,2025,6
+human-survival,HUN,Hungary,97.269,28,2025,6
+human-survival,NLD,Netherlands,97.192,29,2025,6
+human-survival,FRA,France,97.004,30,2025,6
+human-survival,GBR,United Kingdom,96.758,31,2025,6
+human-survival,NZL,New Zealand,96.741,32,2025,6
+human-survival,ARE,United Arab Emirates,96.513,33,2025,6
+human-survival,MLT,Malta,96.473,34,2025,6
+human-survival,LVA,Latvia,96.41,35,2025,6
+human-survival,CYP,Cyprus,96.384,36,2025,6
+human-survival,MKD,North Macedonia,96.146,37,2025,6
+human-survival,CAN,Canada,95.885,38,2025,6
+human-survival,USA,United States,95.667,39,2025,6
+human-survival,MDV,Maldives,95.578,40,2025,5
+human-survival,SAU,Saudi Arabia,95.465,41,2025,6
+human-survival,IRL,Ireland,95.387,42,2025,6
+human-survival,QAT,Qatar,95.287,43,2025,5
+human-survival,POL,Poland,95.162,44,2025,6
+human-survival,HRV,Croatia,95.056,45,2025,6
+human-survival,KWT,Kuwait,94.938,46,2025,6
+human-survival,URY,Uruguay,94.896,47,2025,6
+human-survival,RUS,Russian Federation,94.728,48,2025,6
+human-survival,CHL,Chile,94.585,49,2025,6
+human-survival,MNE,Montenegro,94.362,50,2025,6
+human-survival,SVK,Slovak Republic,94.283,51,2025,5
+human-survival,MYS,Malaysia,93.843,52,2025,6
+human-survival,BHR,Bahrain,93.549,53,2025,5
+human-survival,SRB,Serbia,93.462,54,2025,6
+human-survival,CHN,China,93.442,55,2025,6
+human-survival,BGR,Bulgaria,93.42,56,2025,6
+human-survival,CRI,Costa Rica,93.267,57,2025,6
+human-survival,TUR,Turkiye,93.2,58,2025,6
+human-survival,ARM,Armenia,93.089,59,2025,6
+human-survival,ROU,Romania,93.071,60,2025,6
+human-survival,BRN,Brunei Darussalam,93.054,61,2025,5
+human-survival,KAZ,Kazakhstan,93.029,62,2025,6
+human-survival,ATG,Antigua and Barbuda,92.926,63,2025,5
+human-survival,BRB,Barbados,92.914,64,2025,6
+human-survival,TUN,Tunisia,92.592,65,2025,6
+human-survival,SYC,Seychelles,92.362,66,2025,6
+human-survival,CUB,Cuba,92.023,67,2025,6
+human-survival,GEO,Georgia,91.883,68,2025,6
+human-survival,THA,Thailand,91.431,69,2025,6
+human-survival,AZE,Azerbaijan,91.346,70,2025,6
+human-survival,BRA,Brazil,91.273,71,2025,6
+human-survival,MUS,Mauritius,91.154,72,2025,6
+human-survival,OMN,Oman,91.119,73,2025,6
+human-survival,UZB,Uzbekistan,91.089,74,2025,6
+human-survival,COL,Colombia,90.704,75,2025,6
+human-survival,ALB,Albania,90.626,76,2025,6
+human-survival,UKR,Ukraine,90.15,77,2025,6
+human-survival,IRN,"Iran, Islamic Rep.",90.144,78,2025,6
+human-survival,TON,Tonga,89.991,79,2025,5
+human-survival,MEX,Mexico,89.71,80,2025,6
+human-survival,JOR,Jordan,89.134,81,2025,6
+human-survival,SLV,El Salvador,88.753,82,2025,6
+human-survival,TKM,Turkmenistan,88.631,83,2025,6
+human-survival,MDA,Moldova,88.628,84,2025,6
+human-survival,PLW,Palau,88.618,85,2025,5
+human-survival,VNM,Viet Nam,88.463,86,2025,6
+human-survival,EGY,"Egypt, Arab Rep.",88.25,87,2025,6
+human-survival,TTO,Trinidad and Tobago,88.023,88,2025,6
+human-survival,DZA,Algeria,87.776,89,2025,6
+human-survival,PAN,Panama,87.584,90,2025,6
+human-survival,NRU,Naoero,87.452,91,2025,5
+human-survival,KGZ,Kyrgyz Republic,87.404,92,2025,6
+human-survival,MAR,Morocco,87.304,93,2025,6
+human-survival,VEN,"Venezuela, RB",87.282,94,2025,6
+human-survival,BLZ,Belize,87.268,95,2025,6
+human-survival,PRY,Paraguay,87.069,96,2025,6
+human-survival,IRQ,Iraq,86.849,97,2025,6
+human-survival,BIH,Bosnia and Herzegovina,86.839,98,2025,5
+human-survival,DOM,Dominican Republic,86.807,99,2025,6
+human-survival,LCA,St. Lucia,86.546,100,2025,5
+human-survival,BTN,Bhutan,86.533,101,2025,5
+human-survival,ECU,Ecuador,86.471,102,2025,6
+human-survival,PER,Peru,86.116,103,2025,6
+human-survival,LBN,Lebanon,86.078,104,2025,6
+human-survival,WSM,Samoa,86.006,105,2025,6
+human-survival,SUR,Suriname,85.94,106,2025,6
+human-survival,CPV,Cabo Verde,85.634,107,2025,6
+human-survival,DMA,Dominica,85.472,108,2025,5
+human-survival,IDN,Indonesia,85.294,109,2025,6
+human-survival,JAM,Jamaica,85.139,110,2025,6
+human-survival,TUV,Tuvalu,84.66,111,2025,5
+human-survival,TJK,Tajikistan,84.019,112,2025,6
+human-survival,GUY,Guyana,82.989,113,2025,6
+human-survival,LBY,Libya,81.44,114,2025,6
+human-survival,IND,India,81.407,115,2025,6
+human-survival,LKA,Sri Lanka,81.337,116,2025,6
+human-survival,PHL,Philippines,80.634,117,2025,6
+human-survival,FJI,Fiji,79.529,118,2025,6
+human-survival,MNG,Mongolia,79.528,119,2025,6
+human-survival,BOL,Bolivia,78.673,120,2025,6
+human-survival,KHM,Cambodia,78.261,121,2025,6
+human-survival,HND,Honduras,77.884,122,2025,6
+human-survival,ZAF,South Africa,77.874,123,2025,6
+human-survival,MHL,Marshall Islands,77.466,124,2025,5
+human-survival,NPL,Nepal,76.992,125,2025,6
+human-survival,SYR,Syrian Arab Republic,74.376,126,2025,6
+human-survival,GTM,Guatemala,72.374,127,2025,6
+human-survival,GAB,Gabon,71.617,128,2025,6
+human-survival,BGD,Bangladesh,70.623,129,2025,6
+human-survival,FSM,"Micronesia, Fed. Sts.",70.355,130,2025,5
+human-survival,BWA,Botswana,70.161,131,2025,6
+human-survival,MMR,Myanmar,69.758,132,2025,6
+human-survival,LAO,Lao PDR,69.49,133,2025,6
+human-survival,PAK,Pakistan,68.048,134,2025,6
+human-survival,SEN,Senegal,67.251,135,2025,6
+human-survival,SWZ,Eswatini,65.992,136,2025,6
+human-survival,PRK,"Korea, Dem. People's Rep.",63.209,137,2025,5
+human-survival,GHA,Ghana,62.915,138,2025,6
+human-survival,TLS,Timor-Leste,62.403,139,2025,6
+human-survival,KIR,Kiribati,62,140,2025,6
+human-survival,YEM,"Yemen, Rep.",61.485,141,2025,5
+human-survival,VUT,Vanuatu,61.148,142,2025,6
+human-survival,DJI,Djibouti,61.131,143,2025,6
+human-survival,MRT,Mauritania,60.495,144,2025,6
+human-survival,SDN,Sudan,58.581,145,2025,6
+human-survival,COM,Comoros,58.5,146,2025,6
+human-survival,CIV,Cote d'Ivoire,57.398,147,2025,6
+human-survival,CMR,Cameroon,56.984,148,2025,6
+human-survival,AGO,Angola,54.822,149,2025,6
+human-survival,AFG,Afghanistan,54.784,150,2025,6
+human-survival,NAM,Namibia,54.783,151,2025,6
+human-survival,STP,Sao Tome and Principe,54.425,152,2025,6
+human-survival,LSO,Lesotho,54.143,153,2025,5
+human-survival,RWA,Rwanda,52.94,154,2025,6
+human-survival,GMB,"Gambia, The",51.563,155,2025,6
+human-survival,SLB,Solomon Islands,50.03,156,2025,6
+human-survival,ZWE,Zimbabwe,48.648,157,2025,6
+human-survival,NGA,Nigeria,48.513,158,2025,6
+human-survival,MLI,Mali,47.882,159,2025,6
+human-survival,KEN,Kenya,47.147,160,2025,6
+human-survival,TGO,Togo,46.241,161,2025,6
+human-survival,COG,"Congo, Rep.",45.853,162,2025,6
+human-survival,TZA,Tanzania,44.487,163,2025,6
+human-survival,GIN,Guinea,44.405,164,2025,6
+human-survival,BEN,Benin,43.686,165,2025,6
+human-survival,UGA,Uganda,39.357,166,2025,6
+human-survival,BFA,Burkina Faso,39.292,167,2025,6
+human-survival,MOZ,Mozambique,39.132,168,2025,6
+human-survival,ETH,Ethiopia,37.593,169,2025,6
+human-survival,ZMB,Zambia,37.374,170,2025,6
+human-survival,MWI,Malawi,37.367,171,2025,6
+human-survival,GNB,Guinea-Bissau,37.21,172,2025,6
+human-survival,PNG,Papua New Guinea,34.75,173,2025,6
+human-survival,SLE,Sierra Leone,33.902,174,2025,6
+human-survival,BDI,Burundi,32.411,175,2025,5
+human-survival,SOM,"Somalia, Fed. Rep.",32.328,176,2025,6
+human-survival,HTI,Haiti,31.874,177,2025,6
+human-survival,NER,Niger,31.335,178,2025,6
+human-survival,LBR,Liberia,30.504,179,2025,6
+human-survival,MDG,Madagascar,26.294,180,2025,6
+human-survival,SSD,South Sudan,23.402,181,2025,6
+human-survival,TCD,Chad,23.32,182,2025,6
+human-survival,CAF,Central African Republic,21.613,183,2025,6
+human-survival,COD,"Congo, Dem. Rep.",19.834,184,2025,6
+retirement-power,EGY,"Egypt, Arab Rep.",6430.276,1,2025,2
+retirement-power,SYR,Syrian Arab Republic,5698.309,2,2025,2
+retirement-power,AFG,Afghanistan,5074.332,3,2025,2
+retirement-power,NGA,Nigeria,4773.875,4,2025,2
+retirement-power,IRN,"Iran, Islamic Rep.",4706.098,5,2025,2
+retirement-power,ETH,Ethiopia,4423.389,6,2025,2
+retirement-power,IND,India,4401.804,7,2025,2
+retirement-power,PAK,Pakistan,4272.639,8,2025,2
+retirement-power,TKM,Turkmenistan,4182.709,9,2025,2
+retirement-power,BTN,Bhutan,4140.088,10,2025,2
+retirement-power,BDI,Burundi,3967.997,11,2025,2
+retirement-power,NPL,Nepal,3864.192,12,2025,2
+retirement-power,TZA,Tanzania,3841.307,13,2025,2
+retirement-power,RWA,Rwanda,3832.7,14,2025,2
+retirement-power,LKA,Sri Lanka,3709.36,15,2025,2
+retirement-power,BLR,Belarus,3616.726,16,2025,2
+retirement-power,UZB,Uzbekistan,3520.412,17,2025,2
+retirement-power,UKR,Ukraine,3513.732,18,2025,2
+retirement-power,GMB,"Gambia, The",3493.076,19,2025,2
+retirement-power,LAO,Lao PDR,3482.752,20,2025,2
+retirement-power,VNM,Viet Nam,3465.242,21,2025,2
+retirement-power,BGD,Bangladesh,3458.98,22,2025,2
+retirement-power,MDG,Madagascar,3443.67,23,2025,2
+retirement-power,MMR,Myanmar,3422.966,24,2025,2
+retirement-power,SLE,Sierra Leone,3271.526,25,2025,2
+retirement-power,MRT,Mauritania,3263.456,26,2025,2
+retirement-power,IDN,Indonesia,3252.658,27,2025,2
+retirement-power,DZA,Algeria,3153.277,28,2025,2
+retirement-power,TJK,Tajikistan,3132.305,29,2025,2
+retirement-power,AZE,Azerbaijan,3131.066,30,2025,2
+retirement-power,THA,Thailand,3100.321,31,2025,2
+retirement-power,TUN,Tunisia,3056.808,32,2025,2
+retirement-power,BFA,Burkina Faso,3013.498,33,2025,2
+retirement-power,MLI,Mali,3008.179,34,2025,2
+retirement-power,MNG,Mongolia,3002.514,35,2025,2
+retirement-power,MYS,Malaysia,2994.774,36,2025,2
+retirement-power,ZMB,Zambia,2993.883,37,2025,2
+retirement-power,KGZ,Kyrgyz Republic,2979.342,38,2025,2
+retirement-power,BEN,Benin,2966.285,39,2025,2
+retirement-power,LBY,Libya,2959.629,40,2025,2
+retirement-power,NER,Niger,2915.765,41,2025,2
+retirement-power,AGO,Angola,2905.642,42,2025,2
+retirement-power,ERI,Eritrea,2900.892,43,2025,2
+retirement-power,KEN,Kenya,2874.388,44,2025,2
+retirement-power,LSO,Lesotho,2870.028,45,2025,2
+retirement-power,PHL,Philippines,2800.544,46,2025,2
+retirement-power,MWI,Malawi,2791.594,47,2025,2
+retirement-power,CMR,Cameroon,2784.235,48,2025,2
+retirement-power,UGA,Uganda,2749.39,49,2025,2
+retirement-power,KAZ,Kazakhstan,2729.689,50,2025,2
+retirement-power,KHM,Cambodia,2725.034,51,2025,2
+retirement-power,RUS,Russian Federation,2720.139,52,2025,2
+retirement-power,NIC,Nicaragua,2706.142,53,2025,2
+retirement-power,TGO,Togo,2664.621,54,2025,2
+retirement-power,PRY,Paraguay,2624.905,55,2025,2
+retirement-power,TCD,Chad,2612.344,56,2025,2
+retirement-power,DOM,Dominican Republic,2603.551,57,2025,2
+retirement-power,GNB,Guinea-Bissau,2588.03,58,2025,2
+retirement-power,FJI,Fiji,2584.781,59,2025,2
+retirement-power,SEN,Senegal,2569.058,60,2025,2
+retirement-power,BOL,Bolivia,2559.985,61,2025,2
+retirement-power,CIV,Cote d'Ivoire,2549.444,62,2025,2
+retirement-power,BWA,Botswana,2542.472,63,2025,2
+retirement-power,GEO,Georgia,2521.598,64,2025,2
+retirement-power,COG,"Congo, Rep.",2516.28,65,2025,2
+retirement-power,MOZ,Mozambique,2513.299,66,2025,2
+retirement-power,SOM,"Somalia, Fed. Rep.",2505.618,67,2025,2
+retirement-power,SDN,Sudan,2481.458,68,2025,2
+retirement-power,BRN,Brunei Darussalam,2481.025,69,2025,2
+retirement-power,ARM,Armenia,2441.246,70,2025,2
+retirement-power,MKD,North Macedonia,2440.549,71,2025,2
+retirement-power,COL,Colombia,2433.449,72,2025,2
+retirement-power,NAM,Namibia,2424.221,73,2025,2
+retirement-power,GHA,Ghana,2391.799,74,2025,2
+retirement-power,GIN,Guinea,2390.001,75,2025,2
+retirement-power,SWZ,Eswatini,2388.652,76,2025,2
+retirement-power,SUR,Suriname,2383.956,77,2025,2
+retirement-power,IRQ,Iraq,2381.012,78,2025,2
+retirement-power,MAR,Morocco,2361.396,79,2025,2
+retirement-power,ZAF,South Africa,2311.22,80,2025,2
+retirement-power,MUS,Mauritius,2287.781,81,2025,2
+retirement-power,ECU,Ecuador,2264.974,82,2025,2
+retirement-power,BIH,Bosnia and Herzegovina,2255.681,83,2025,2
+retirement-power,CAF,Central African Republic,2246.701,84,2025,2
+retirement-power,TLS,Timor-Leste,2243.925,85,2025,2
+retirement-power,GTM,Guatemala,2237.683,86,2025,2
+retirement-power,JOR,Jordan,2230.681,87,2025,2
+retirement-power,TUR,Turkiye,2223.51,88,2025,2
+retirement-power,ARG,Argentina,2209.794,89,2025,2
+retirement-power,GNQ,Equatorial Guinea,2199.46,90,2025,2
+retirement-power,BRA,Brazil,2164.365,91,2025,2
+retirement-power,COD,"Congo, Dem. Rep.",2143.221,92,2025,2
+retirement-power,BGR,Bulgaria,2139.672,93,2025,2
+retirement-power,SLV,El Salvador,2132.894,94,2025,2
+retirement-power,GUY,Guyana,2131.793,95,2025,2
+retirement-power,OMN,Oman,2114.208,96,2025,2
+retirement-power,CHN,China,2078.256,97,2025,2
+retirement-power,GAB,Gabon,2072.026,98,2025,2
+retirement-power,HND,Honduras,2056.961,99,2025,2
+retirement-power,ROU,Romania,2050.187,100,2025,2
+retirement-power,BHR,Bahrain,2049.478,101,2025,2
+retirement-power,MNE,Montenegro,2021.068,102,2025,2
+retirement-power,PAN,Panama,2013.263,103,2025,2
+retirement-power,DJI,Djibouti,2007.045,104,2025,2
+retirement-power,SAU,Saudi Arabia,2004.56,105,2025,2
+retirement-power,MDA,Moldova,1980.007,106,2025,2
+retirement-power,SRB,Serbia,1964.406,107,2025,2
+retirement-power,CHL,Chile,1953.936,108,2025,2
+retirement-power,LBR,Liberia,1874.49,109,2025,2
+retirement-power,PER,Peru,1851.067,110,2025,2
+retirement-power,CPV,Cabo Verde,1847.188,111,2025,2
+retirement-power,ALB,Albania,1842.264,112,2025,2
+retirement-power,BLZ,Belize,1838.876,113,2025,2
+retirement-power,POL,Poland,1822.711,114,2025,2
+retirement-power,TTO,Trinidad and Tobago,1757.106,115,2025,2
+retirement-power,SYC,Seychelles,1742.597,116,2025,2
+retirement-power,DMA,Dominica,1733.039,117,2025,2
+retirement-power,HUN,Hungary,1726.502,118,2025,2
+retirement-power,COM,Comoros,1719.823,119,2025,2
+retirement-power,MEX,Mexico,1701.113,120,2025,2
+retirement-power,HRV,Croatia,1699.325,121,2025,2
+retirement-power,LCA,St. Lucia,1693.1,122,2025,2
+retirement-power,KWT,Kuwait,1672.906,123,2025,2
+retirement-power,JAM,Jamaica,1619.438,124,2025,2
+retirement-power,GRD,Grenada,1618.738,125,2025,2
+retirement-power,KOR,"Korea, Rep.",1616.18,126,2025,2
+retirement-power,LTU,Lithuania,1610.141,127,2025,2
+retirement-power,MDV,Maldives,1610.116,128,2025,2
+retirement-power,VCT,St. Vincent and the Grenadines,1608.953,129,2025,2
+retirement-power,LVA,Latvia,1602.842,130,2025,2
+retirement-power,KIR,Kiribati,1601.443,131,2025,2
+retirement-power,CRI,Costa Rica,1600.747,132,2025,2
+retirement-power,SVK,Slovak Republic,1564.246,133,2025,2
+retirement-power,ZWE,Zimbabwe,1552.221,134,2025,2
+retirement-power,PRT,Portugal,1539.845,135,2025,2
+retirement-power,LBN,Lebanon,1530.696,136,2025,2
+retirement-power,GRC,Greece,1525.664,137,2025,2
+retirement-power,CYP,Cyprus,1494.247,138,2025,2
+retirement-power,CZE,Czechia,1492.866,139,2025,2
+retirement-power,SVN,Slovenia,1492.853,140,2025,2
+retirement-power,PNG,Papua New Guinea,1492.711,141,2025,2
+retirement-power,WSM,Samoa,1479.235,142,2025,2
+retirement-power,STP,Sao Tome and Principe,1475.619,143,2025,2
+retirement-power,ESP,Spain,1455.886,144,2025,2
+retirement-power,MLT,Malta,1449.907,145,2025,2
+retirement-power,JPN,Japan,1448.257,146,2025,2
+retirement-power,ARE,United Arab Emirates,1432.83,147,2025,2
+retirement-power,URY,Uruguay,1379.68,148,2025,2
+retirement-power,ITA,Italy,1372.419,149,2025,2
+retirement-power,AND,Andorra,1323.009,150,2025,2
+retirement-power,QAT,Qatar,1321.001,151,2025,2
+retirement-power,EST,Estonia,1317.426,152,2025,2
+retirement-power,SGP,Singapore,1277.038,153,2025,2
+retirement-power,TON,Tonga,1276.278,154,2025,2
+retirement-power,KNA,St. Kitts and Nevis,1258.086,155,2025,2
+retirement-power,ATG,Antigua and Barbuda,1232.044,156,2025,2
+retirement-power,DEU,Germany,1231.033,157,2025,2
+retirement-power,FRA,France,1208.147,158,2025,2
+retirement-power,SSD,South Sudan,1203.4,159,2025,2
+retirement-power,SMR,San Marino,1202.434,160,2025,2
+retirement-power,AUT,Austria,1179.405,161,2025,2
+retirement-power,NRU,Naoero,1171.777,162,2025,2
+retirement-power,NLD,Netherlands,1153.288,163,2025,2
+retirement-power,BEL,Belgium,1146.692,164,2025,2
+retirement-power,NZL,New Zealand,1114.014,165,2025,2
+retirement-power,CAN,Canada,1109.182,166,2025,2
+retirement-power,SWE,Sweden,1104.815,167,2025,2
+retirement-power,FIN,Finland,1103.439,168,2025,2
+retirement-power,SLB,Solomon Islands,1088.796,169,2025,2
+retirement-power,GBR,United Kingdom,1082.598,170,2025,2
+retirement-power,FSM,"Micronesia, Fed. Sts.",1079.126,171,2025,2
+retirement-power,AUS,Australia,1054.971,172,2025,2
+retirement-power,MHL,Marshall Islands,1050.344,173,2025,2
+retirement-power,NOR,Norway,1039.446,174,2025,2
+retirement-power,PLW,Palau,1038.079,175,2025,2
+retirement-power,TUV,Tuvalu,1028.441,176,2025,2
+retirement-power,LUX,Luxembourg,1013.708,177,2025,2
+retirement-power,USA,United States,1000,178,2025,2
+retirement-power,VUT,Vanuatu,984.349,179,2025,2
+retirement-power,IRL,Ireland,978.988,180,2025,2
+retirement-power,HTI,Haiti,978.714,181,2025,2
+retirement-power,DNK,Denmark,956.681,182,2025,2
+retirement-power,ISR,Israel,944.234,183,2025,2
+retirement-power,BHS,"Bahamas, The",917.744,184,2025,2
+retirement-power,CHE,Switzerland,780.217,185,2025,2
+retirement-power,ISL,Iceland,770.962,186,2025,2
+retirement-power,BRB,Barbados,758.351,187,2025,2
+work-to-buy,USA,United States,0.887,1,2024,2
+work-to-buy,CHE,Switzerland,1.099,2,2024,2
+work-to-buy,AUT,Austria,1.188,3,2024,2
+work-to-buy,GBR,United Kingdom,1.262,4,2024,2
+work-to-buy,NLD,Netherlands,1.389,5,2024,2
+work-to-buy,DEU,Germany,1.692,6,2024,2
+work-to-buy,CAN,Canada,1.714,7,2024,2
+work-to-buy,FIN,Finland,1.802,8,2024,2
+work-to-buy,CYP,Cyprus,1.957,9,2024,2
+work-to-buy,SWE,Sweden,1.979,10,2024,2
+work-to-buy,SVN,Slovenia,2.234,11,2024,2
+work-to-buy,ITA,Italy,2.31,12,2024,2
+work-to-buy,ESP,Spain,2.339,13,2024,2
+work-to-buy,ISR,Israel,2.388,14,2024,2
+work-to-buy,MLT,Malta,2.415,15,2024,2
+work-to-buy,RUS,Russian Federation,2.418,16,2024,2
+work-to-buy,CZE,Czechia,2.672,17,2024,2
+work-to-buy,LTU,Lithuania,2.764,18,2024,2
+work-to-buy,EST,Estonia,3.241,19,2024,2
+work-to-buy,MYS,Malaysia,3.27,20,2024,2
+work-to-buy,KOR,"Korea, Rep.",3.347,21,2024,2
+work-to-buy,TUR,Turkiye,3.477,22,2024,2
+work-to-buy,LVA,Latvia,3.73,23,2024,2
+work-to-buy,ROU,Romania,3.835,24,2024,2
+work-to-buy,GRC,Greece,4.04,25,2024,2
+work-to-buy,BGR,Bulgaria,4.258,26,2024,2
+work-to-buy,PAN,Panama,4.576,27,2024,2
+work-to-buy,CHL,Chile,4.763,28,2024,2
+work-to-buy,SVK,Slovak Republic,5.363,29,2024,2
+work-to-buy,BRA,Brazil,5.37,30,2024,2
+work-to-buy,KAZ,Kazakhstan,6.084,31,2024,2
+work-to-buy,BOL,Bolivia,6.618,32,2024,2
+work-to-buy,MEX,Mexico,6.712,33,2024,2
+work-to-buy,SRB,Serbia,7.039,34,2024,2
+work-to-buy,DOM,Dominican Republic,7.222,35,2024,2
+work-to-buy,MNE,Montenegro,7.305,36,2024,2
+work-to-buy,COL,Colombia,7.558,37,2024,2
+work-to-buy,VNM,Viet Nam,8.228,38,2024,2
+work-to-buy,MDA,Moldova,8.291,39,2024,2
+work-to-buy,PRY,Paraguay,8.418,40,2024,2
+work-to-buy,PER,Peru,9.519,41,2024,2
+work-to-buy,TUN,Tunisia,9.604,42,2024,2
+work-to-buy,JAM,Jamaica,9.663,43,2024,2
+work-to-buy,IRN,"Iran, Islamic Rep.",10.585,44,2024,2
+work-to-buy,BIH,Bosnia and Herzegovina,10.662,45,2024,2
+work-to-buy,HND,Honduras,12.502,46,2024,2
+work-to-buy,PHL,Philippines,13.409,47,2024,2
+work-to-buy,ARM,Armenia,13.556,48,2024,2
+work-to-buy,KGZ,Kyrgyz Republic,14.235,49,2024,2
+work-to-buy,SEN,Senegal,17.418,50,2024,2
+work-to-buy,CIV,Cote d'Ivoire,17.95,51,2024,2
+work-to-buy,BEN,Benin,19.555,52,2024,2
+work-to-buy,LAO,Lao PDR,20.022,53,2024,2
+work-to-buy,EGY,"Egypt, Arab Rep.",21.512,54,2024,2
+work-to-buy,PAK,Pakistan,22.114,55,2024,2
+work-to-buy,TGO,Togo,22.785,56,2024,2
+work-to-buy,MLI,Mali,24.549,57,2024,2
+work-to-buy,BFA,Burkina Faso,25.367,58,2024,2
+work-to-buy,TCD,Chad,26.218,59,2024,2
+work-to-buy,GNB,Guinea-Bissau,28.848,60,2024,2
+work-to-buy,KEN,Kenya,29.84,61,2024,2
+work-to-buy,UGA,Uganda,30.07,62,2024,2
+work-to-buy,ETH,Ethiopia,34.127,63,2024,2
+work-to-buy,ZMB,Zambia,42.305,64,2024,2
+work-to-buy,NER,Niger,45.057,65,2024,2
+work-to-buy,MOZ,Mozambique,52.881,66,2024,2
