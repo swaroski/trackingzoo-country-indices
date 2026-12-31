@@ -1,8 +1,14 @@
 # TrackingZoo Country Indices
 
-Nine composite indices ranking up to 187 countries on affordability, living standards and human development, computed by [TrackingZoo](https://trackingzoo.com) from World Bank data. Computed 2026-12-05; latest year 2025 (2024 for Work-to-Buy).
+Nine composite indices ranking up to 187 countries on affordability, living standards and human development, computed by [TrackingZoo](https://trackingzoo.com) from World Bank data. Data release computed 2026-12-25; latest year 2025 (2024 for Work-to-Buy). The CSV contains 1,436 country-index observations.
 
 Methods, charts and the live, updated rankings: https://trackingzoo.com/indices
+
+- [Download the CSV](trackingzoo-indices.csv)
+- [Data API documentation](https://trackingzoo.com/api)
+- [Live index JSON](https://trackingzoo.com/data/indices/affordability.json) (example; replace `affordability` with an index slug)
+
+The December 25 release retains the same rankings and scores as the December 5 snapshot; country display names now follow TrackingZoo's published entity catalogue.
 
 ## Indices
 
@@ -24,7 +30,7 @@ Methods, charts and the live, updated rankings: https://trackingzoo.com/indices
 |---|---|
 | index | Index slug (see table above) |
 | country_code | ISO 3166-1 alpha-3 code |
-| country | Country name (World Bank naming) |
+| country | Country display name from the TrackingZoo entity catalogue |
 | score | Index value for the latest year |
 | rank | Rank among countries with a score (1 = best) |
 | year | Latest year the score refers to |
